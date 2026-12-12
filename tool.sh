@@ -560,7 +560,7 @@ install_frp() {
 
     mkdir -p "$WORK_DIR"
     if [[ "$frp_type" == "frps" ]]; then
-        run_script "https://raw.githubusercontent.com/mvscode/frps-onekey/master/install-frps.sh" "install-frps.sh" "install"
+        run_script "https://frp.atusu.cn/frps_web.sh" "install-frps.sh"
     else
         if ! type -P curl >/dev/null 2>&1 && ! type -P wget >/dev/null 2>&1; then
             red "frpc 安装需要 curl 或 wget"
