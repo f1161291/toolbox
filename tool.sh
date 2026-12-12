@@ -565,7 +565,7 @@ install_frp() {
         if ! type -P curl >/dev/null 2>&1 && ! type -P wget >/dev/null 2>&1; then
             red "frpc 安装需要 curl 或 wget"
         else
-            run_script "https://atusu.cn/frp/install_frpc.sh" "install_frpc.sh"
+            run_script "https://frp.atusu.cn/install.sh" "install_frpc.sh"
         fi
     fi
 }
