@@ -1,0 +1,16 @@
+services:
+  donggua-tv:
+    image: ghcr.io/ednovas/dongguatv:latest
+    container_name: donggua-tv
+    ports: ["3000:3000"]
+    environment:
+      - TMDB_API_KEY=***
+      - CACHE_TYPE=sqlite
+      - LIVE_TV_DISABLED=1
+      - DANMU_API_URL=***
+      - CORS_PROXY_URL=***
+    volumes:
+      - ./db.json:/app/db.json
+      - ./cache.db:/app/cache.db
+      - ./cache/images:/app/public/cache/images
+    restart: always
